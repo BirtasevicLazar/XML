@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<artikli>
+  <artikal>
+    <sifra>1255555554545</sifra>
+    <barkod>1255555554545</barkod>
+    <naziv>Računar ZEUS i7-12700KF/DDR4 32GB/M.2 512GB/GT710</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>DESKTOP RAČUNARI</nadgrupa>
+    <grupa>Desktop računari bez OS</grupa>
+    <proizvodjac>Zeus</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>52530</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>69990</web_cena>
+    <mpcena>69990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija></deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Matična ploča:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;1700 Biostar H610MHC 2.0&amp;nbsp; VGA/HDMI M.2&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Procesor:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;1700 Intel i7-12700KF 3.6 GHz&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;CPU Cooler:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;Zeus Z400 1700/1200/AM4/AM5 TDP 140W&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Memorija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;2x &lt;span data-teams="true"&gt;DDR4 16GB 3200 MHz AData XPG&amp;nbsp; AX4U320016G16A-SBKD35&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;SSD:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;M.2 NVME 512GB AData ALEG-710-512GCS 2400MBs/1800MBs&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Grafička karta:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;PCI-E Asus GT710-SL-2GD5-BRK-EVO&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kući&amp;scaron;te:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;ZEUS S08B 500W&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Garancija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;36 Meseci&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Proizvođač procesora">
+          <vrednost>Intel</vrednost>
+        </filter>
+        <filter ime="Procesor">
+          <vrednost>Intel® Core™ i7</vrednost>
+        </filter>
+        <filter ime="Memorija">
+          <vrednost>32GB</vrednost>
+        </filter>
+        <filter ime="HDD">
+          <vrednost>None</vrednost>
+        </filter>
+        <filter ime="SSD">
+          <vrednost>512GB</vrednost>
+        </filter>
+        <filter ime="M.2">
+          <vrednost>None</vrednost>
+        </filter>
+        <filter ime="Grafika">
+          <vrednost>G710</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>PS-TPD-1050FNFAGE-N</sifra>
+    <barkod>4711475640191</barkod>
+    <naziv>Napajanje 1050W ThermalTake Toughpower GF A3  80+ Gold Modularno Snow</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>RAČUNARSKE KOMPONENTE</nadgrupa>
+    <grupa>NAPAJANJA</grupa>
+    <proizvodjac>Thermaltake</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>16309.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>24490</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Napajanje 1050W ThermalTake Toughpower GF A3 &amp;nbsp;80+ Gold Modularno Snow&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;NAPAJANJA&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;USPON D.O.O.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Kina&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="width: 766px;"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Proizvođač&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;&lt;strong&gt;Thermaltake&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Tip&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;Napajanje&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Model&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;&lt;strong&gt;Toughfpower PF3 1050W&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Snaga&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;1050 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Temperatura radnog ambienta&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;0&amp;deg;C to +40&amp;deg;C | +5&amp;deg;C to +40&amp;deg;C&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Efikasnost&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;80 PLUS Gold&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Dimenzije&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;140 x 86 x 150 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Boja&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Sertifikati&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;CE, LVD, UKCA, FCC, ICES, TUV, CB, cTUVus, BSMI, CCC, EAC&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Sata priključaka&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;12&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Molex Priključaka&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;4&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;th style="width: 248.125px;"&gt;&lt;strong&gt;Garantni rok&lt;/strong&gt;&lt;/th&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="xl65" style="width: 248.125px;" height="20"&gt;&lt;strong&gt;Prava potro&amp;scaron;ača&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 489.312px;"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>031043</sifra>
+    <barkod>8605062706147</barkod>
+    <naziv>Toner Xprint TL-5120H Pantum (BM5100fdw/BM5100fdn/BP5100dn/BP5100dw/BM5100adn/BM5100adw) 6000str</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>TONERI, KERTRIDŽ, RIBONI, MASTILA</nadgrupa>
+    <grupa>Toneri</grupa>
+    <proizvodjac>Xprint</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>1009.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>2090</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Toner Xprint TL-5120H Pantum BP5100dn/BP5100dw/BM5100adn/BM5100adw/BM5100fdn 6000str.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;Toneri&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kompatibilnost:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Pantum BP5100dn/BP5100dw/BM5100adn/BM5100adw/BM5100fdn&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kapacitet:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;~6000 strana&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;8605062706147&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>P73-08538</sifra>
+    <barkod></barkod>
+    <naziv>Microsoft Windows Server Standard 2025 64bit English 1pk DSP OEI DVD 16 core P73-08538</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>SOFTWARE</nadgrupa>
+    <grupa>Microsoft</grupa>
+    <proizvodjac>Microsoft</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>76489.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>129990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Microsoft Windows Server Standard 2025 64bit English 1pk DSP OEI DVD 16 core P73-08538&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;Microsoft&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;p&gt;Microsoft Windows Server Standard 2025 64bit English 1pk DSP OEI DVD 16 core P73-08538&lt;/p&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>130130</sifra>
+    <barkod></barkod>
+    <naziv>Memorijski ključ Paradox PMC-5</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>ALARMNI SISTEM PARADOX</nadgrupa>
+    <grupa>Ostalo</grupa>
+    <proizvodjac>Paradox</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model>0</model>
+    <kolicina>1</kolicina>
+    <b2bcena>6109.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>3999</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table style="width: 646px;"&gt;&lt;tbody&gt;&lt;tr&gt;
+                                                    &lt;td style="width: 131.969px;"&gt;Model&lt;/td&gt;
+                                                    &lt;td style="width: 485.469px;"&gt;Memorijski ključ Paradox PMC-5&lt;/td&gt;
+                                                    &lt;/tr&gt;&lt;tr&gt;
+                                                    &lt;td style="width: 131.969px;"&gt;Robna grupa&lt;/td&gt;
+                                                    &lt;td style="width: 485.469px;"&gt;Ostalo&lt;/td&gt;
+                                                    &lt;/tr&gt;&lt;tr&gt;
+                                                    &lt;td style="width: 131.969px;"&gt;Uvoznik&lt;/td&gt;
+                                                    &lt;td style="width: 485.469px;"&gt;&lt;/td&gt;
+                                                    &lt;/tr&gt;&lt;tr&gt;
+                                                    &lt;td style="width: 131.969px;"&gt;Zemlja porekla&lt;/td&gt;
+                                                    &lt;td style="width: 485.469px;"&gt;&lt;/td&gt;
+                                                    &lt;/tr&gt;&lt;tr&gt;
+                                                    &lt;td style="width: 131.969px;"&gt;Prava potrošača&lt;/td&gt;
+                                                    &lt;td style="width: 485.469px;"&gt;Zagarantovana sva prava kupaca po osnovu zakona o zaštiti potrošača&lt;/td&gt;
+                                                    &lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;p&gt;Memorijski ključ Paradox PMC-5&lt;/p&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>4444444444126</sifra>
+    <barkod>4444444444126</barkod>
+    <naziv>Laserski štampač Pantum BP5100dn + Toner Pantum TL-5120x, 15000str.</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>ŠTAMPAČI, SKENERI I FOTOKOPIRI</nadgrupa>
+    <grupa>LASERSKI</grupa>
+    <proizvodjac>Pantum</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>2</kolicina>
+    <b2bcena>25989.6</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>35690</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Laserski &amp;scaron;tampač Pantum BP5100dn + Toner Pantum TL-5120x, 15000str.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;LASERSKI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;&amp;Scaron;tampanje:&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Brzina &amp;scaron;tampe:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;40 strana u minuti (A4) / 42 strane u minuti (Letter)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Vreme prve &amp;scaron;tampe:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Manje od 6.9 sekundi&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Preporučeni mesečni obim stranica:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;750 do 4000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Mesečni radni ciklus:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;100,000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Jezik &amp;scaron;tampača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;PCL5e, PCL6, PS&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kontrolna tabla:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;2-linijski LCD ekran&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Brzina procesora:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;1.2 GHz&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Memorija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;512 MB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dvostrano &amp;scaron;tampanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Mogućnost &amp;scaron;tampanja sa mobilnog uređaja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;AirPrint, Mopria, iOS aplikacija / Android aplikacija&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;NFC funkcija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;NE&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Obrada papira:&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ulazni kapacitet ladice za papir:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Standardna ladica za papir: 250 stranica, Opciona ladica za papir: PT-511H, 550 stranica (Maksimalno: 2); Ladica za vi&amp;scaron;enamenski papir: 60 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Izlazni kapacitet ladice za papir:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;150 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tipovi medija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Papir (običan, debeli, tanak, recikliran), providne folije, karton, etikete, koverta&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Veličine medija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;A4, A5, JIS B5, ISO B5, A6, Letter, Legal, Executive, Folio, Oficio, Statement, japanske razglednice, Monarh koverta, DL koverta, C5 koverta, C6 koverta, No.10 koverta, ZL, Veliki 16K, Veliki 32K, 16K, 32K, B6, Yougata4, Razglednica, Younaga3, Nagagata3, Yougata2&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Težina medija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Ladica za ulaz papira: 60-120g/m&amp;sup2;; Vi&amp;scaron;enamenska ladica: 60-200g/m&amp;sup2;; Opciona ladica: 60-120g/m&amp;sup2;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Ostalo:&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;364 x 344 x 257mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Težina (sa kertridžima):&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;9.3kg&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Temperaturni opseg:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Preporučena temperatura: 10～32℃; &lt;br /&gt;Raspon vlage: 20% ～ 80%&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ulazni napon:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;110V: AC100-127V, 50/60Hz, 14A; 220V: AC220-240V, 50/60Hz, 7A&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Nivo buke:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;Scaron;tampanje &amp;le; 54dB(A), &lt;br /&gt;Spreman &amp;le; 30dB(A)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Potro&amp;scaron;nja energije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Prosečna potro&amp;scaron;nja pri &amp;scaron;tampanju &amp;le; 650W, &lt;br /&gt;Spreman &amp;le; 50W, &lt;br /&gt;Stanje mirovanja &amp;le; 1W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kompatibilnost operativnih sistema:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Microsoft Windows: Server2008/Server2012/Server2016/XP/Vista/Win7/Win8/Win8.1/Win10/Win11 (32/64 bit); &lt;br /&gt;Mac OS: 10.8/10.9/10.10/10.11/10.12/10.13/10.14/10.15/11/12; &lt;br /&gt;Linux: Ubuntu 14.04/16.04/18.04/20.04, Debian 10.0, Centos 7 (32/64 bit), &lt;br /&gt;Astra Linux Special Edition V1.6, Redhat 8.0.0, Centos 8.2 (64 bit)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Interfejs:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;High-speed USB 2.0; IEEE 802.3 10/100/1000Base-Tx&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Potro&amp;scaron;ni materijal:&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip potro&amp;scaron;nog materijala:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Kertridž tonera i jedinica za bubanj&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Starter kertridž (TL-5120):&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;3000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Starter jedinica za bubanj (DL-5120):&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;30000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Standardni kertridž (TL-5120):&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;3000 stranica, TL-5120H: 6000 stranica, TL-5120X: 15000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Standardna jedinica za bubanj (DL-5120):&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;30000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td width="88%"&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>4902000</sifra>
+    <barkod>0606002942591</barkod>
+    <naziv>Konvektorski radijator CINI AERO-D snaga 2000W</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>GREJANJE</nadgrupa>
+    <grupa>Radijatori</grupa>
+    <proizvodjac>CINI</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>2</kolicina>
+    <b2bcena>11923.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>15899</web_cena>
+    <mpcena>16999</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table style="width: 616px;"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131px;"&gt;Model&lt;/td&gt;&#13;
+&lt;td style="width: 485px;"&gt;Konvektorski radijator CINI AERO-D snaga 2000W&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131px;"&gt;Robna grupa&lt;/td&gt;&#13;
+&lt;td style="width: 485px;"&gt;Radijatori&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131px;"&gt;Uvoznik&lt;/td&gt;&#13;
+&lt;td style="width: 485px;"&gt;CINI D.O.O.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131px;"&gt;Zemlja porekla&lt;/td&gt;&#13;
+&lt;td style="width: 485px;"&gt;Republika Srbija&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131px;"&gt;Prava potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;td style="width: 485px;"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Električni&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Snaga:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;2000 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ostale karakteristike:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;AERO električni radijator sastoji se od: &amp;bull; kući&amp;scaron;ta izrađenog od pocinkovanog lima, koji je zavr&amp;scaron;no obrađen elektrostatskim nano&amp;scaron;enjem epoksi-poliesterskog praha (&amp;bdquo;plastificiranjem&amp;ldquo;). &amp;bull; elektronskog termostata, koji obezbeđuje precizno merenje i regulaciju sobne temperature (+/- 0.5&amp;deg; C), te na taj način omogućava u&amp;scaron;tedu u utro&amp;scaron;ku električne energije i pun komfor grejanja &amp;bull; cevnog orebrenog grejača čija je povr&amp;scaron;ina znatno povećana, čime se smanjuje njegova temperatura, povećava vek trajanja i izbegava sagorevanje čestica pra&amp;scaron;ine na njemu &amp;bull; specijalnih izolatora koji obezbežuju potpunu za&amp;scaron;titu od napona dodira (klasa II za&amp;scaron;tite). Rad električnog radijatora AERO zasniva se na principu prirodne cirkulacije vazduha (konvekciji), kao i na zračenju, &amp;scaron;to ga razlikuje od običnih konvektora i grejalica i svrstava u grupu radijatora. &amp;bdquo;Suvi &amp;ldquo; radijator znači da za izmenu toplote ne koristi dodatni medijum (voda, ulje), već isključivo vazduh, čime je izbegnuta mogućnost zamrzavanja ili povećanja pritiska unutar grejnog tela. U električni radijator AERO ugrađen je i sigurnosni elemenat, koji &amp;scaron;titi uređaj od pregrevanja u slučaju bilo kakvog kvara ili nepravilong rukovanja i kao i sve ostale za&amp;scaron;tite predviđene standardom. Uređaj nije predviđen za rad u prostorijama visoke vlažnosti (kupatila, saune) niti na mestima gde ima prskajuće vode. Uređaj se izrađuje u tri varijante i to 1000 W, 1500 W i 2000 W sa priključnim naponom od 220-230V.&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Bela&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&#13;&lt;br&gt;&lt;p&gt;&lt;strong&gt;NAPOMENA : Radijator se kupuje bez podnih nosača.&amp;nbsp; Podni nosači se mogu kupiti odvojeno.&lt;/strong&gt;&lt;/p&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Snaga">
+          <vrednost>Od 1200W do 2000W</vrednost>
+        </filter>
+        <filter ime="Tip">
+          <vrednost>Konvektorski radijator</vrednost>
+        </filter>
+        <filter ime="Boja">
+          <vrednost>Bela</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>GV-N5060WF2MAX OC-8G</sifra>
+    <barkod>4719331356699B</barkod>
+    <naziv>Grafička karta Gigabyte GeForce RTX 5060 Windforce OC GV-N5060WF2MAX OC-8GD 8GB GDDR7</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>GRAFIČKE KARTE</nadgrupa>
+    <grupa>nVidia grafičke karte</grupa>
+    <proizvodjac>Gigabyte</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>31507.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>42990</web_cena>
+    <mpcena>44990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Grafička karta Gigabyte GeForce RTX 5060 Windforce OC GV-N5060WF2MAX OC-8GD 8GB GDDR7&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;nVidia grafičke karte&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;&#13;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="width: 100%;" width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Grafički procesor&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;GeForce RTX&amp;trade; 5060&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Osnovni takt&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;2512 MHz (Referentna kartica: 2497 MHz)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;CUDA&amp;reg; jezgri&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;3840&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Takt memorije&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;28 Gbps&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Veličina memorije&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;8 GB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Tip memorije&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;GDDR7&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;&amp;Scaron;irina memorijskog sabira&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;128 bit&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Kartica sabirnice&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;PCI-E 5.0&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Digitalna maksimalna rezolucija&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;7680x4320&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Vi&amp;scaron;estruki prikazi&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;4&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Veličina kartice&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;D=199mm, &amp;Scaron;=116mm, V=40mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;PCB format&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;ATX&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;DirectX&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;DirectX 12 API&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;OpenGL&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;4.6&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Preporučeni PSU&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;550W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Povezivanje sa napajanjem&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;8 Pin*1&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Izlazi&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;DisplayPort 2.1b *3, &lt;br /&gt;HDMI 2.1b *1&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&lt;strong&gt;Pribor&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Brzi vodič&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;" width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;" width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Model">
+          <vrednost>RTX 5060</vrednost>
+        </filter>
+        <filter ime="Količina memorije">
+          <vrednost>8 GB</vrednost>
+        </filter>
+        <filter ime="Memorijska magistrala">
+          <vrednost>128 bit</vrednost>
+        </filter>
+        <filter ime="Tip memorije">
+          <vrednost>GDDR7</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>ZUS600R</sifra>
+    <barkod>8606033831783</barkod>
+    <naziv>Napajanje 600W ZEUS ZUS600R 12cm</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>RAČUNARSKE KOMPONENTE</nadgrupa>
+    <grupa>NAPAJANJA</grupa>
+    <proizvodjac>Zeus</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>2233.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>3990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Napajanje 600W ZEUS ZUS600R 12cm&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;NAPAJANJA&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Snaga&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;ATX 600 W (realna snaga, nalepnica ZUS 650)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Pakovanje&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Mala braon kutija, pakovano u rinfuzi&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Materijal kući&amp;scaron;ta&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;0.5 mm SECC&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Ventilator&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;12 cm sa za&amp;scaron;titnom mrežicom, crno kući&amp;scaron;te&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Kablovi&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Crni, ravni kablovi&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Konektori&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;20+4 pina, 4+4 pina za CPU, 3x SATA, 1x IDE 4 pina, 2x PCI-E 6 pina&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Ulazni priključak&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Ulazni konektor + I/O&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;strong&gt;Napojni kabl&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Evropski kabl dužine 1.2 m&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+    
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>6942351402406</sifra>
+    <barkod>6942351402406</barkod>
+    <naziv>SMART QLED TV 50 Hisense 50E7NQ 3840x2160/UHD/4K/DVB-T2/S2/C</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>TV, AUDIO, VIDEO</nadgrupa>
+    <grupa>TELEVIZORI</grupa>
+    <proizvodjac>hisense</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>36913.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>52150</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;SMART QLED TV 50 Hisense 50E7NQ 3840x2160/UHD/4K/DVB-T2/S2/C&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;TELEVIZORI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="width: 100%;" width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Energetska klasa&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;E&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Veličina ekrana&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;50 inča (127cm)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Rezolucija&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;4K Ultra HD (3.840 x 2.160)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Tip ekrana&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;QLED&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Pozadinsko osvetljenje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;DLED&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Nativni kontrast&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;4.000:1&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Osvežavanje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;60Hz&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Osvetljenje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;330 nita&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Odnos stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;16:9&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Uglovi gledanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;178 stepeni vertikalni, 178 stepeni horizontalni&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Ostalo&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Smanjivanje MPEG &amp;scaron;uma, HLG, Dolby Vision, Quantum Dot tehnologija, 4K HDR Immersive, HDR10+ decoding, MEMC, 3D digitalni postepeni filter&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Digitalni signal&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;DVB-T, DVB-C, DVB-T2, DVB-S2&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Formati&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;AVI, MKV, MOV, MPEG, MP4, WMV, FLV, TS, HEVC, AVC, WebM&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Formati&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;AAC, MP3, WMA, WAV, FLAC, OPUS, MPEG&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Snaga zvučnika&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;2 x 10W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Tehnologije&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Equalizer, Dolby Atmos, DTS Virtual:X&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Antenski&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;2x RF tip&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;HDMI ulaz&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;3&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Analogni video ulazi&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;AV&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Audio izlaz&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;3.5mm, 1x S/PDIF, 1 x audio (L/R) izlaz&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Ukupno USB priključaka&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;2&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;USB&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;2x USB 2.0&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Ostali priključci/Slotovi&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;RJ-45 (Ethernet LAN), CI +&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Wi-Fi&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Bluetooth&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Opis bežične veze&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;IEEE 802.11 a/b/g/n/ac-2.4G,5G&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Operativni sistem&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;VIDAA Smart OS&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Upravljanje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Izdavanje glasovnih komandi&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Aplikacije&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;YouTube, Netflix, Games, Deezer, Rakuten TV, DAZN, Plex, Disney+, UEFA TV, Redbull TV, NBA, Kidoodle TV, Toon Goggles, EON, Hungama Play, Prime Video, Apple Airplay 2, FIFA+, SWEET.TV, Apple TV+, AccuWeather, App Store, VIDAA Art, VIDAA Free, Tet+, YouTube kids&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Ostalo&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Roditeljska kontrola&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Montiranje na zid&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;VESA 200mm x 400mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Masa&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;11.3kg (sa postoljem)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="row-spec-td-name" style="width: 11.9961%;"&gt;Dimenzije&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;1.234mm x 768mm x 274mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;"&gt;&#13;&lt;br&gt;&lt;p&gt;&lt;span data-olk-copy-source="MessageBody"&gt;Zakonska saobraznost&lt;/span&gt;&lt;/p&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;&#13;&lt;br&gt;&lt;p&gt;24 meseca&lt;br /&gt;Pravo na 5 godina zakonske saobraznosti ostvaruje se isključivo registracijom na sajtu:&amp;nbsp;&lt;a title="https://cc.hisense.com/rs/produzena-garancija" href="https://cc.hisense.com/rs/produzena-garancija" target="_blank" rel="noopener noreferrer" data-auth="NotApplicable" data-linkindex="16"&gt;https://cc.hisense.com/rs/produzena-garancija&lt;/a&gt;&lt;/p&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 11.9961%;" width="12%"&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.9056%;"&gt;6942351402406&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+  
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Dijagonala ekrana">
+          <vrednost>48” - 50"</vrednost>
+        </filter>
+        <filter ime="Rezolucija">
+          <vrednost>3840 x 2160 4K</vrednost>
+        </filter>
+        <filter ime="DVB-T2 tjuner">
+          <vrednost>Da</vrednost>
+        </filter>
+        <filter ime="Tip ekrana">
+          <vrednost>QLED</vrednost>
+        </filter>
+        <filter ime="Smart TV">
+          <vrednost>Da</vrednost>
+        </filter>
+        <filter ime="Operativni sistem">
+          <vrednost>VIDAA</vrednost>
+        </filter>
+        <filter ime="Wi-Fi">
+          <vrednost>Da</vrednost>
+        </filter>
+        <filter ime="Lan priključak">
+          <vrednost>Da</vrednost>
+        </filter>
+        <filter ime="HDMI priključak">
+          <vrednost>3</vrednost>
+        </filter>
+        <filter ime="USB">
+          <vrednost>2</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>86060338328278</sifra>
+    <barkod>86060338328278</barkod>
+    <naziv>Računar ZEUS BF R5-3600/16GB/M.2 512GB/RX580</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>DESKTOP RAČUNARI</nadgrupa>
+    <grupa>Desktop računari bez OS</grupa>
+    <proizvodjac>Zeus</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>38749.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>53990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija></deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Matična ploča:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;AM4 Biostar A520MHP VGA/HDMI/M.2&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Procesor:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;AMD AM4 Ryzen 5 3600 4.2GHz BOX&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Memorija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;DDR4 16GB 3200 MHz AData XPG&amp;nbsp; AX4U320016G16A-SBKD35&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;SSD:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;M.2 NVME 512GB AData ALEG-710-512GCS 2400MBs/1800MBs&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Grafička karta:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;Biostar RX580 8GB GDDR5 256 bit 2XDP/HDMI&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kući&amp;scaron;te:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&lt;span data-teams="true"&gt;Zeus Y03B 700W&lt;/span&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Garancija:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;36 Meseci&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>031042</sifra>
+    <barkod>8605062706390</barkod>
+    <naziv>Drum Xprint Pantum DL-410 P3010dw/P3300dn/P3300dw/M6700dw/M7100dn/M7100dw/M7310dw 12000str.</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>TONERI, KERTRIDŽ, RIBONI, MASTILA</nadgrupa>
+    <grupa>Toneri</grupa>
+    <proizvodjac>Xprint</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>1213.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>0</web_cena>
+    <mpcena>2500</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table style="height: 176px; width: 100%;" border="1" width="100%"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr style="height: 22px;"&gt;&#13;
+&lt;td style="height: 22px;" width="10%"&gt;Model:&lt;/td&gt;&#13;
+&lt;td style="height: 22px;" width="90%"&gt;Drum Xprint DL-410 P3010dw/P3300dn/P3300dw/M6700dw/M7100dn/M7100dw/M7310dw 12000str.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr style="height: 44px;"&gt;&#13;
+&lt;td style="height: 44px;" width="10%"&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td style="height: 44px;" width="90%"&gt;Toneri&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr style="height: 22px;"&gt;&#13;
+&lt;td style="height: 22px;" width="10%"&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td style="height: 22px;" width="90%"&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr style="height: 44px;"&gt;&#13;
+&lt;td style="height: 44px;" width="10%"&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td style="height: 44px;" width="90%"&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr style="height: 44px;"&gt;&#13;
+&lt;td style="height: 44px;" width="10%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td style="height: 44px;" width="90%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="border-collapse: collapse; width: 65.7225%; height: 154px;" border="1"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;Kapacitet stranica crnog tonera&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;3.000 stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;&#13;&lt;br&gt;&lt;div class="col-xs-6" title="Količina po pakovanju"&gt;Količina po pakovanju&lt;/div&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;1 komad&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;&#13;&lt;br&gt;&lt;div class="col-xs-6" title="Kompatibilni brend"&gt;Kompatibilni brend&lt;/div&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;Pantum&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;Kompatibilnost&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;P3010dw,P3300dw,M6700dw,M7100dn,M7100dw,M7310dw&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;Multipakovanje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;X&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr style="height: 22px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 26.2622%; height: 22px;"&gt;&#13;&lt;br&gt;&lt;div class="col-xs-6" title="Tehnologija &amp;scaron;tampe"&gt;Tehnologija &amp;scaron;tampe&lt;/div&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 35.9446%; height: 22px;"&gt;Laseri&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>2Z628A</sifra>
+    <barkod>195161936425</barkod>
+    <naziv>MFP HP LaserJet Pro 4103fdn 1200x1200/42ppm/512MB/LAN/WiFi/USB/DADF/Toner W1510 2Z628A</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>ŠTAMPAČI, SKENERI I FOTOKOPIRI</nadgrupa>
+    <grupa>LASERSKI</grupa>
+    <proizvodjac>HP</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>39423</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>51090</web_cena>
+    <mpcena>53690</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;MFP HP LaserJet Pro 4103fdn 1200x1200/42ppm/512MB/LAN/WiFi/USB/DADF/Toner W1510 2Z628A&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;LASERSKI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Funkcija i vrsta printera&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Mono multifunkcionalni&amp;nbsp; laserski &amp;scaron;tampač&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;&amp;Scaron;tampa&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Mono laser printer&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Rezolucija &amp;scaron;tampe&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;1200 x 1200&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Duplex &amp;scaron;tampa&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Automatic (default)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Najveća brzina &amp;scaron;tampe (str/min)&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;42&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Maksimalni mesečni obim &amp;scaron;tampe&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;80000 strana&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Specifikacija skenera&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Tip skenera&amp;nbsp;&amp;nbsp; Fletbed &amp;scaron;tampanje, ADF&lt;br /&gt;Format skenirane datoteke&amp;nbsp;&amp;nbsp; PDF, JPG, TIFF&lt;br /&gt;Pobolj&amp;scaron;ana rezolucija skeniranja&amp;nbsp;&amp;nbsp; Do 1200 x 1200 dpi&lt;br /&gt;Rezolucija skeniranja, optičko&amp;nbsp;&amp;nbsp; Do 1200 x 1200 dpi&lt;br /&gt;Veličina materijala za skeniranje (mehanizam za automatsko ubacivanje dokumenata), maksimalna&lt;br /&gt;216 x 356 mm&lt;br /&gt;Veličina materijala za skeniranje (mehanizam za automatsko ubacivanje dokumenata), minimalna&lt;br /&gt;102 x 152 mm&lt;br /&gt;Veličina materijala za skeniranje, maksimalna&lt;br /&gt;216 x 297 mm&lt;br /&gt;Brzina skeniranja (normalni, A4)&lt;br /&gt;Do 29 str/min/46 slika u minutu (crno-belo), do 20 str/min/34 slika u minutu (u boji) 3&lt;br /&gt;Brzina obostranog skeniranja (normalni, A4)&lt;br /&gt;Do 46 spm (crno-belo), do 34 spm (u boji) 3&lt;br /&gt;Brzina obostranog skeniranja (normalni, letter)&lt;br /&gt;Up to 49 ipm (b&amp;amp;w), up to 36 ipm (color) 3&lt;br /&gt;Brzina skeniranja (normalni, letter)Up to 31 ppm/49 ipm (b&amp;amp;w), up to 21 ppm/36 ipm (color) 3&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Specifikacija kopira&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Brzina kopiranja (crno-belo, normalni kvalitet, A4)&amp;nbsp;&amp;nbsp; Do 40 cpm&lt;br /&gt;Rezolucija kopiranja (crno-beli tekst)&amp;nbsp;&amp;nbsp; Do 600 x 600 dpi&lt;br /&gt;Rezolucija kopiranja (tekst i grafika u boji)&amp;nbsp;&amp;nbsp; Do 600 x 600 dpi&lt;br /&gt;Kopije, maksimalno&amp;nbsp;&amp;nbsp; Do 9999 kopija&lt;br /&gt;Postavke za smanjivanje / povećavanje prilikom kopiranja&amp;nbsp;&amp;nbsp; 25 do 400%&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Specifikacija faxa&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Brzina faksa (A4)&amp;nbsp;&amp;nbsp;&amp;nbsp; 6 str/min&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Ostalo&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Displej&amp;nbsp;&amp;nbsp; 2.7" (6.86 cm) intuitive color touchscreen (CGD)&lt;br /&gt;Broj USB 2.0 portova&amp;nbsp;&amp;nbsp;&amp;nbsp; 1 Hi-Speed USB 2.0&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Povezivost&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;LAN&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Potro&amp;scaron;ni materijal&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Originalni crni HP LaserJet kertridž sa tonerom (~3 050 stranica); W1510A; HP 151X Originalni crni LaserJet kertridž sa tonerom (~9 700 stranica); W1510X&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Garancija&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Zagarantovana sva prava po Zakonu o za&amp;scaron;titi potro&amp;scaron;ača.&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Sadržaj kutije&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 893px;"&gt;Multifunkcionalni uređaj HP LaserJet Pro 4103fdn;&lt;br /&gt;&amp;nbsp;Unapred instalirani originalni crni HP LaserJet kertridž sa tonerom (3050 stranica);&lt;br /&gt;Vodič kroz prve korake;&lt;br /&gt;&amp;nbsp;Letak za podr&amp;scaron;ku;&lt;br /&gt;&amp;nbsp;Garantni list;&lt;br /&gt;Letak sa propisima;&lt;br /&gt;&amp;nbsp;Kabl za napajanje 6&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 122px;" width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 893px;" width="88%"&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 122px;"&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 893px;"&gt;195161936425&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>Tab 90</sifra>
+    <barkod>6931548318118</barkod>
+    <naziv>Tablet 10.92 Blackview Tab 90 4G LTE Dual sim 800x1280 HD IPS/8GB/128GB/13MP-8MP/Android 14/Gray</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>LAPTOP I TABLET RAČUNARI</nadgrupa>
+    <grupa>TABLET RAČUNARI</grupa>
+    <proizvodjac>Blackview</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>11617.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>16990</web_cena>
+    <mpcena>21990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Tablet 10.92 Blackview Tab 90 4G LTE Dual sim 800x1280 HD IPS/8GB/128GB/13MP-8MP/Android 14/Gray&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;TABLET RAČUNARI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="width: 100%;" width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr style="height: 44px;"&gt;&#13;&lt;br&gt;&lt;td style="width: 12.0079%; height: 44px;"&gt;&lt;strong&gt;Napomena&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.8937%; height: 44px;"&gt;&lt;em&gt;Kupovinom&lt;/em&gt;&lt;strong&gt; Tablet 10.92 Blackview Tab 90&lt;/strong&gt;&lt;em&gt;&amp;nbsp;u periodu promocije,&amp;nbsp;ostvarujete pravo na&lt;/em&gt;&lt;strong&gt; Bežične slu&amp;scaron;alice Blackview AirBuds 4 &lt;/strong&gt;&lt;em&gt;po ceni od &lt;strong&gt;1 RSD.&lt;/strong&gt;&lt;/em&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 12.0079%;"&gt;Opis&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.8937%;"&gt;&lt;strong&gt;Model:&lt;/strong&gt; Tab 90&lt;br /&gt;&lt;strong&gt;Boje:&lt;/strong&gt; Tinta siva, Frost plava, Ružičasta&lt;br /&gt;&lt;strong&gt;Dimenzije:&lt;/strong&gt; 256,9 * 168,5 * 9,5 mm&lt;br /&gt;&lt;strong&gt;Težina:&lt;/strong&gt; 544 g&lt;br /&gt;&lt;strong&gt;Ekran:&lt;/strong&gt; 10,92 inča, 800 * 1280 HD IPS, 83% odnos ekrana i tela&lt;br /&gt;&lt;strong&gt;CPU:&lt;/strong&gt; Unisoc T606; Octa-core&lt;br /&gt;&lt;strong&gt;RAM i ROM:&lt;/strong&gt; 8GB RAM + do 16GB pro&amp;scaron;irenja, DDR4X&lt;br /&gt;128GB + do 1TB pro&amp;scaron;irenja, UFS2.1&lt;br /&gt;&lt;strong&gt;SIM slot:&lt;/strong&gt; Dvostruki; 2 * SIM kartice / 1 * SIM + 1 * TF kartica&lt;br /&gt;&lt;strong&gt;Maksimalni kapacitet TF kartice:&lt;/strong&gt; 1TB&lt;br /&gt;&lt;strong&gt;Operativni sistem:&lt;/strong&gt; Android 14&lt;br /&gt;&lt;strong&gt;Zadnja kamera:&lt;/strong&gt; 13MP (Samsung&amp;reg; ISOCELL 4H7)&lt;br /&gt;&lt;strong&gt;Prednja kamera:&lt;/strong&gt; 8MP&lt;br /&gt;&lt;strong&gt;Kapacitet baterije:&lt;/strong&gt; 8200mAh; 10W brzo punjenje&lt;br /&gt;&lt;strong&gt;Zvučnik:&lt;/strong&gt; 1217 * 2 komada; Smart-K&lt;br /&gt;&lt;strong&gt;Wi-Fi:&lt;/strong&gt; IEEE802.11 a/b/g/n/ac&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 12.0079%;" width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.8937%;" width="88%"&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 12.0079%;"&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 87.8937%;"&gt;6931548318118&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Operativni sistem">
+          <vrednost>Android</vrednost>
+        </filter>
+        <filter ime="Veličina ekrana">
+          <vrednost>9.0" - 11"</vrednost>
+        </filter>
+        <filter ime="Procesor tip">
+          <vrednost>Unisoc</vrednost>
+        </filter>
+        <filter ime="Radna memorija">
+          <vrednost>8GB</vrednost>
+        </filter>
+        <filter ime="Interna memorija">
+          <vrednost>16GB</vrednost>
+        </filter>
+        <filter ime="Boja">
+          <vrednost>Siva</vrednost>
+        </filter>
+        <filter ime="Mogućnost proširenja memorije">
+          <vrednost>Da</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>198156534620</sifra>
+    <barkod>198156534620</barkod>
+    <naziv>Monitor 23.8 Lenovo L24-4e 1920x1080/IPS/4ms/100Hz/HDMI/VGA</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>RAČUNARSKE PERIFERIJE</nadgrupa>
+    <grupa>MONITORI</grupa>
+    <proizvodjac>Lenovo</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>3</kolicina>
+    <b2bcena>8761.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>10990</web_cena>
+    <mpcena>11590</mpcena>
+    <energetska_klasa>E</energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf>https://www.uspon.rs/images/energetska_klasa/141261185-Label_2250229.svg</energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Monitor 23.8 Lenovo L24-4e 1920x1080/IPS/4ms/100Hz/HDMI/VGA&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;MONITORI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td colspan="2"&gt;&lt;strong&gt;Ekran&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Veličina ekrana&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;23,8 inča&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Rezolucija&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;1920 x 1080 piksela (Full HD)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip panela&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;IPS&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Osvetljenje&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;W-LED&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Odnos stranica&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;16:9&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Osvetljenost&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;250 cd/m&amp;sup2;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kontrast&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;1300:1&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Vreme odziva&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;4 ms (Extreme Mode) / 6 ms (Normal Mode)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ugao gledanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;178&amp;deg; horizontalno / 178&amp;deg; vertikalno&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Frekvencija osvežavanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;48Hz &amp;ndash; 100Hz&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Premaz ekrana&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Mat&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Pokriće boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;99% sRGB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Broj boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;16,7 miliona&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dubina boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;8-bit (6-bit + FRC)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Veličina piksela&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;0,2745 x 0,2745 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td colspan="2"&gt;&lt;strong&gt;Povezivanje&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;HDMI&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;1 x HDMI 1.4&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;VGA&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;1 x VGA&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td colspan="2"&gt;&lt;strong&gt;Fizičke karakteristike&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije bez postolja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;539,8 x 44,0 x 325,7 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije sa postoljem&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;539,8 x 180,0 x 402,9 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Težina&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;3 kg&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Montaža na zid (VESA)&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;100 x 100 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Nagib&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;-5&amp;deg; napred, 22&amp;deg; nazad&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td colspan="2"&gt;&lt;strong&gt;Potro&amp;scaron;nja energije&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tipična potro&amp;scaron;nja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;16 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Maksimalna potro&amp;scaron;nja&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;19 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Potro&amp;scaron;nja u stanju pripravnosti&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;lt;0,5 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Energetska klasa&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;E&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td colspan="2"&gt;&lt;strong&gt;Ostalo&lt;/strong&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kompatibilnost sa operativnim sistemima&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Windows 10, Windows 11&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dodatne funkcije&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Redukcija plavog svetla, Flicker-Free tehnologija&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Osvežavanje">
+          <vrednost>100 Hz</vrednost>
+        </filter>
+        <filter ime="Vreme odziva">
+          <vrednost>4ms</vrednost>
+        </filter>
+        <filter ime="Rezolucija">
+          <vrednost>1920 x 1080  Full HD</vrednost>
+        </filter>
+        <filter ime="Tip panela">
+          <vrednost>IPS</vrednost>
+        </filter>
+        <filter ime="Dijagonala">
+          <vrednost>22" - 24.5"</vrednost>
+        </filter>
+        <filter ime="VGA">
+          <vrednost>Da</vrednost>
+        </filter>
+        <filter ime="HDMI">
+          <vrednost>Da</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>4895229139732</sifra>
+    <barkod>4895229139732</barkod>
+    <naziv>Bežične slušalice Philips TAH4209BK/00 - Crne</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>SLUŠALICE I MIKROFONI</nadgrupa>
+    <grupa>Bežične slušalice</grupa>
+    <proizvodjac>Philips</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>5</kolicina>
+    <b2bcena>3488.4</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>5400</web_cena>
+    <mpcena>5690</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Bežične slu&amp;scaron;alice Philips TAH4209BK/00 - Crne&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;Bežične slu&amp;scaron;alice&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Opis proizvoda:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;&amp;bull; Odličan zvuk zahvaljujući drajverima od 32 mm i solidna pasivna izolacija buke.&lt;br /&gt;&amp;bull; Dynamic Bass funkcija i njeno aktiviranje putem Philips Headphones aplikacije za ljubitelje dobrog basa.&lt;br /&gt;&amp;bull; Napredna Bluetooth veza obezbeđuje stabilniju vezu za besprekorno strimovanje.&lt;br /&gt;&amp;bull; Do 55 sati reprodukcije sa samo jednim punjenjem i vreme punjenja od samo 2 sata.&lt;br /&gt;&amp;bull; Poseduju tehnologiju redukovanja buke mikrofona.&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Klasične slu&amp;scaron;alice&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Bežične:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Gejmerske:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Povezivanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Bluetooth&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Mikrofon:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Pozicija mikrofona:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Na slu&amp;scaron;alici&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Osetljivost:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;112dB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Sistem:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Stereo&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip magneta:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Dinamički&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Frekventni odziv:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;20Hz - 20KHz&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Impedansa:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;32 &amp;Omega;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Maksimalna ulazna snaga:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;20mW&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Poni&amp;scaron;tavanje okolne buke (mikrofon):&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Odvojiv mikrofon:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Pozadinsko osvetljenje slu&amp;scaron;alica:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Napajanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Punjiva baterija&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Domet:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Do 10m&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kapacitet baterije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;600 mAh&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Vreme punjenja baterije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;približno 2 sata&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ukupna autonomija baterije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;do 55 sati&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ostalo:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Bluetooth verzija: 5.3&lt;br /&gt;Podr&amp;scaron;ka za aplikaciju Philips Headphones&lt;br /&gt;Brzo punjenje - 2 sata reprodukcije za 15 minuta punjenja&lt;br /&gt;Kompatibilne su sa Apple Siri i Google pomoćnikom&lt;br /&gt;Sklopiv dizajn&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije (&amp;Scaron;xVxD):&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;15.5 x 17.6 x 4.25 cm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Masa:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;0.16 kg&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;4895229139732&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Sistem">
+          <vrednost>Stereo</vrednost>
+        </filter>
+        <filter ime="Mikrofon">
+          <vrednost>Da</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>8720389001048</sifra>
+    <barkod>8720389001048</barkod>
+    <naziv>Parna stanica Philips PSG8040/60</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>MALI KUĆNI APARATI</nadgrupa>
+    <grupa>Pegle</grupa>
+    <proizvodjac>Philips</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>1</kolicina>
+    <b2bcena>42024</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>51999</web_cena>
+    <mpcena>56999</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table style="width: 646px;"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131.969px;"&gt;Model&lt;/td&gt;&#13;
+&lt;td style="width: 485.469px;"&gt;Parna Stanica PSG8040/60 PHILIPS&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131.969px;"&gt;Robna grupa&lt;/td&gt;&#13;
+&lt;td style="width: 485.469px;"&gt;Pegle&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131.969px;"&gt;Uvoznik&lt;/td&gt;&#13;
+&lt;td style="width: 485.469px;"&gt;Mison d.o.o.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131.969px;"&gt;Zemlja porekla&lt;/td&gt;&#13;
+&lt;td style="width: 485.469px;"&gt;Indonezija&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td style="width: 131.969px;"&gt;Prava potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;td style="width: 485.469px;"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Opis proizvoda:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;&#13;&lt;br&gt;&lt;ul&gt;&#13;&lt;br&gt;&lt;li&gt;Peglajte 40% brže uz funkciju Speed Mode koja automatski prilagođava količinu pare brzini peglanja kako biste brže zavr&amp;scaron;ili sa peglanjem.&lt;/li&gt;&#13;&lt;br&gt;&lt;li&gt;Zahvaljujući tehnologiji OptimalTEMP, ova pegla nikad neće progoreti nijednu tkaninu koja se pegla. Možete bez brige da je ostavite na odelu na dasci za peglanje.&lt;/li&gt;&#13;&lt;br&gt;&lt;li&gt;Napredni senzor kretanja prepoznaje kretanje u svakom pravcu, tako da možete veoma lako da peglate parom ili osvežavate haljine, jakne i zavese u vertikalnom položaju.&lt;/li&gt;&#13;&lt;br&gt;&lt;/ul&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Tip:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Parna stanica&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Grejna ploča:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;SteamGlide&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Snaga:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;2700 W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Zlatna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Grejna ploča:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;SteamGlide Elite &amp;scaron;estoslojna obložena titanijumom&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Kapacitet rezervoara za vodu:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;1.8 litara&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Varijabilna para:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;do 170 g/min&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Udar pare:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;do 600 g&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Automatsko iskljucivanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Funkcije:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Pritisak maksimalni 8 bara Spremna za upotrebu za 2 minuta Automatsko uključivanje mlaza pare pri detekciji pokreta preko tkanine Otklanjanje kamenca i či&amp;scaron;ćenje: Easy De-Calc Plus Podsetnik za Calc Clean: svetlost i zvuk Odeljak za odlaganje creva Dužina creva: 1.8 m Odvojiva posuda za vodu Upozorenje za nizak nivo vode Dopunjavanje bilo kada tokom peglanja&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Karakteristike:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Dužina kabla: 1.8 metara&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Masa:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;4.9 kg/pegle i baze&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije (&amp;Scaron;xVxD):&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;&amp;Scaron;xVxD: 47.5 x 28.8 x 22.9 cm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Tip">
+          <vrednost>Parna stanica</vrednost>
+        </filter>
+        <filter ime="Snaga">
+          <vrednost>2100W - 3000W</vrednost>
+        </filter>
+        <filter ime="Boja">
+          <vrednost>Bela</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>1050660</sifra>
+    <barkod>6932554446819</barkod>
+    <naziv>Mobilni telefon Xiaomi Redmi 15C 4/128GB crni</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>MOBILNI I FIKSNI TELEFONI</nadgrupa>
+    <grupa>SMART MOBILNI TELEFONI</grupa>
+    <proizvodjac>Xiaomi</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>5</kolicina>
+    <b2bcena>9883.8</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>12390</web_cena>
+    <mpcena>12990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Mobilni telefon Xiaomi Redmi 15C 4/128GB crni&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;SMART MOBILNI TELEFONI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;" width="12%"&gt;Operativni sistem&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Android 15, HyperOS&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Procesor i grafika&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Čipset: Mediatek Helio G91 Ultra (12 nm)&lt;br /&gt;Procesor: OctaCore (2x2.0 GHz Cortex-A75 &amp;amp; 6x1.8 GHz Cortex-A55)&lt;br /&gt;Grafički procesor: Mali-G52 MC2&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Ekran&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Veličina ekrana: 6.9&amp;rdquo;&lt;br /&gt;Rezolucija: 720 x 1600&lt;br /&gt;Tip ekrana: IPS LCD&lt;br /&gt;Osvežavanje: 120 Hz&lt;br /&gt;Osvetljenje: 660 cd/m&amp;sup2;, 810 cd/m&amp;sup2; (HBM)&lt;br /&gt;Gustina piksela: ~254 ppi&lt;br /&gt;Odnos stranica: 20:9&lt;br /&gt;Za&amp;scaron;tita: Corning Gorilla Glass 3&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Dual sim&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Ram memorija&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;4GB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Interna memorija&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;128GB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Slot za memorijsku karticu&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Zadnja kamera&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;50 MP, f/1.8, 28mm (wide), 1/2.76", 0.64&amp;micro;m, PDAF&lt;br /&gt;QVGA, f/3.0&lt;br /&gt;Karakteristike: LED blic, HDR&lt;br /&gt;Video: 1080p@30fps&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Prednja kamera&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;8 MP, f/2.0, (wide), 1/4.0", 1.12&amp;micro;m&lt;br /&gt;Karakteristike: HDR&lt;br /&gt;Video: 1080p@30fps&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Ostale karakteristike&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Pozicioniranje: GLONASS, GALILEO, Beidou, GPS&lt;br /&gt;Senzori: Senzor otiska prsta, Akcelerometar, Kompas, Virtuelni senzor blizine&lt;br /&gt;Otpornost: IP64&lt;br /&gt;WLAN: Wi-Fi 802.11 a/b/g/n/ac, dual-band&lt;br /&gt;Bluetooth: 5.4&lt;br /&gt;USB: USB-C&lt;br /&gt;FM radio&lt;br /&gt;NFC: Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Baterija&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Kapacitet baterije: 6000 mAh&lt;br /&gt;Snaga punjenja: do 33W&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Boja&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Mreža&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;2G mreža&lt;br /&gt;3G mreža&lt;br /&gt;4G (LTE)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td class="st" style="width: 122px;"&gt;Spolja&amp;scaron;nje karakteristike&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="sc" style="width: 894px;"&gt;Dimenzije: 173.16 x 81.07 x 8.2 mm&lt;br /&gt;Težina: 211 g&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 122px;" width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 894px;" width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>B70VDAT#ABB</sifra>
+    <barkod>199642492165</barkod>
+    <naziv>Računar HP Pro Tower 290 G9 i5-12500/8GB/512GB/M+T</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>RAČUNARI</nadgrupa>
+    <grupa>BRAND-NAME RAČUNARI</grupa>
+    <proizvodjac>HP</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>4</kolicina>
+    <b2bcena>50998.98</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>65990</web_cena>
+    <mpcena>66990</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Računar HP Pro Tower 290 G9 i5-12500/8GB/512GB/M+T&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;BRAND-NAME RAČUNARI&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Precizan podatak o zemlji porekla je dostupan na deklaraciji proizvoda&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;&#13;
+&lt;p&gt;&amp;nbsp;&lt;/p&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Procesor&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;i5-12500&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Memorija&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;8GB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Skladi&amp;scaron;tenje&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;512GB&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Operativni sistem&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Nema&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dodatna oprema&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Mi&amp;scaron; i tastatura&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td width="88%"&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Proizvođač procesora">
+          <vrednost>Intel</vrednost>
+        </filter>
+        <filter ime="Procesor">
+          <vrednost>Core i5</vrednost>
+        </filter>
+        <filter ime="Memorija">
+          <vrednost>8GB</vrednost>
+        </filter>
+        <filter ime="HDD">
+          <vrednost>None</vrednost>
+        </filter>
+        <filter ime="SSD">
+          <vrednost>512GB</vrednost>
+        </filter>
+        <filter ime="M.2">
+          <vrednost>None</vrednost>
+        </filter>
+        <filter ime="Grafička karta">
+          <vrednost>Integrisana u procesoru</vrednost>
+        </filter>
+        <filter ime="Operativni sistem">
+          <vrednost>Bez OS</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+    <artikal>
+    <sifra>5906006235000</sifra>
+    <barkod>5906006235000</barkod>
+    <naziv>Ugradna ploča Hansa BHC36106 šrina 30cm</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>KUĆNA BELA TEHNIKA</nadgrupa>
+    <grupa>Ugradne ploče</grupa>
+    <proizvodjac>Hansa</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>5</kolicina>
+    <b2bcena>12495</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>0</flag_akcijska_cena>
+    <web_cena>16699</web_cena>
+    <mpcena>17399</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Ugradna ploča Hansa BHC36106 &amp;scaron;rina 30cm&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;Ugradne ploče&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;&amp;nbsp;&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td width="12%"&gt;Opis proizvoda:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;&amp;bull; Indikator preostale toplote pruža obave&amp;scaron;tenje da je grejna zona jo&amp;scaron; uvek vruća iako je uga&amp;scaron;ena &amp;scaron;to omogućava bezbedno kuvanje. &lt;br /&gt;&amp;bull; Child Lock funkcija sprečava decu da upale uređaj i onemogućava promenu pode&amp;scaron;avanja dok se uređaj koristi. &lt;br /&gt;&amp;bull; Tajmer omogućava zadavanje vremena kuvanja i kada istekne ploča će automatski isključujiti grejnu zonu uz karakterističan zvuk.&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Vrsta ploče za kuvanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Staklokeramička&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Vrsta:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Nezavisna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Način upravljanja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Senzorsko upravljanje (Na dodir)&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Boja:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Crna&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Ploče/zone za kuvanje:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;2 zone: HiLight grejna zona 18 cm, 1.8 kW &lt;br /&gt;HiLight zona za kuvanje 14.5 cm, 1.2 kW&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Funkcije i karakteristike:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;Brojač minuta &lt;br /&gt;Automatsko ključanje &lt;br /&gt;Instalacija na nivou sa kuhinjskom radnom pločom&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Masa:&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;5 kg&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Dimenzije ploče (&amp;Scaron;xVxD):&lt;/td&gt;&#13;&lt;br&gt;&lt;td class="spec-td-content"&gt;30 x 4.8 x 52 cm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;Zakonska saobraznost 2 godine&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td&gt;EAN:&lt;/td&gt;&#13;&lt;br&gt;&lt;td&gt;5906006235000&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike">
+        <filter ime="Vrsta">
+          <vrednost>Staklokeramička</vrednost>
+        </filter>
+        <filter ime="Boja">
+          <vrednost>Crna</vrednost>
+        </filter>
+        <filter ime="Širina">
+          <vrednost>do 49cm</vrednost>
+        </filter>
+        <filter ime="Dubina">
+          <vrednost>50cm - 59cm</vrednost>
+        </filter>
+      </filter_grupa>
+    </filteri>
+  </artikal>
+  <artikal>
+    <sifra>8422160045561</sifra>
+    <barkod>8422160045561</barkod>
+    <naziv>Presa za kosu Ufesa PP5500 velvet/snaga 60W</naziv>
+    <pdv>20</pdv>
+    <nadgrupa>NEGA LICA I TELA</nadgrupa>
+    <grupa>Nega kose</grupa>
+    <proizvodjac>Ufesa</proizvodjac>
+    <jedinica_mere>Kom</jedinica_mere>
+    <model></model>
+    <kolicina>10+</kolicina>
+    <b2bcena>2111.4</b2bcena>
+    <valuta>RSD</valuta>
+    <flag_akcijska_cena>1</flag_akcijska_cena>
+    <web_cena>3399</web_cena>
+    <mpcena>3499</mpcena>
+    <energetska_klasa></energetska_klasa>
+    <energetska_klasa_link></energetska_klasa_link>
+    <energetska_klasa_pdf></energetska_klasa_pdf>
+    <deklaracija>&lt;table width="100%" frame="border"&gt;&#13;
+&lt;tbody&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Model:&lt;/td&gt;&#13;
+&lt;td&gt;Presa za kosu Ufesa PP5500 velvet/snaga 60W&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Robna grupa:&lt;/td&gt;&#13;
+&lt;td&gt;Nega kose&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Uvoznik:&lt;/td&gt;&#13;
+&lt;td&gt;USPON D.O.O.&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td&gt;Zemlja porekla:&lt;/td&gt;&#13;
+&lt;td&gt;Kina&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;tr&gt;&#13;
+&lt;td width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;
+&lt;td width="88%"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;
+&lt;/tr&gt;&#13;
+&lt;/tbody&gt;&#13;
+&lt;/table&gt;</deklaracija>
+    <opis>&lt;p&gt;&lt;table style="width: 100%;" width="100%" frame="border"&gt;&#13;&lt;br&gt;&lt;tbody&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;"&gt;Opis&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;"&gt;&#13;&lt;br&gt;&lt;p data-start="0" data-end="111"&gt;PP5500 Velvet Pro pegla za kosu je savr&amp;scaron;en dodatak za lako postizanje savr&amp;scaron;eno ravne kose... ili divljih lokni.&lt;/p&gt;&#13;&lt;br&gt;&lt;p data-start="113" data-end="242" data-is-last-node="" data-is-only-node=""&gt;Njena nanokeramička povr&amp;scaron;ina i maksimalna temperatura od 230&amp;ordm; pružaju profesionalne rezultate i sjajnu kosu bez njenog o&amp;scaron;tećenja.&lt;/p&gt;&#13;&lt;br&gt;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="206" data-end="277"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="206" data-end="251" data-col-size="sm"&gt;Tip uređaja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="251" data-end="277"&gt;Pegla za kosu&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="278" data-end="349"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="278" data-end="323" data-col-size="sm"&gt;Nivoi temperature&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="323" data-end="349"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="350" data-end="421"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="350" data-end="395" data-col-size="sm"&gt;Maksimalna temperatura&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="395" data-end="421"&gt;230 &amp;deg;C&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="422" data-end="493"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="422" data-end="467" data-col-size="sm"&gt;Minimalna temperatura&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="467" data-end="493"&gt;120 &amp;deg;C&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="494" data-end="565"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="494" data-end="539" data-col-size="sm"&gt;Vreme zagrevanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="539" data-end="565"&gt;0 s&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="566" data-end="637"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="566" data-end="611" data-col-size="sm"&gt;Wet &amp;amp; Dry&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="611" data-end="637"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="638" data-end="709"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="638" data-end="683" data-col-size="sm"&gt;Oprema&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="683" data-end="709"&gt;Pribor&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="710" data-end="781"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="710" data-end="755" data-col-size="sm"&gt;Funda (torba)&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="755" data-end="781"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="782" data-end="853"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="782" data-end="827" data-col-size="sm"&gt;Brzo zagrevanje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="827" data-end="853"&gt;Da&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="854" data-end="925"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="854" data-end="899" data-col-size="sm"&gt;Premaz&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="899" data-end="925"&gt;Keramički&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="926" data-end="997"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="926" data-end="971" data-col-size="sm"&gt;Za&amp;scaron;tita od pregrevanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="971" data-end="997"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="998" data-end="1069"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="998" data-end="1043" data-col-size="sm"&gt;Automatsko isključivanje&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1043" data-end="1069"&gt;Ne&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1070" data-end="1141"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1070" data-end="1115" data-col-size="sm"&gt;Prikaz/Komanda&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1115" data-end="1141"&gt;Ekran LCD&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1142" data-end="1219"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1142" data-end="1187" data-col-size="sm"&gt;Izvor napajanja&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1187" data-end="1219"&gt;Adapter za struju/akumulator&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1220" data-end="1291"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1220" data-end="1265" data-col-size="sm"&gt;Maksimalna snaga&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1265" data-end="1291"&gt;220 V&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1292" data-end="1364"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1292" data-end="1337" data-col-size="sm"&gt;Vrsta baterije&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1337" data-end="1364"&gt;Električni sa kablom&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1365" data-end="1436"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1365" data-end="1410" data-col-size="sm"&gt;Autonomija&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1410" data-end="1436"&gt;1 min&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1437" data-end="1508"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1437" data-end="1482" data-col-size="sm"&gt;Op&amp;scaron;te karakteristike&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1482" data-end="1508"&gt;&amp;nbsp;&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1509" data-end="1580"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1509" data-end="1554" data-col-size="sm"&gt;Boja (prema proizvođaču)&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1554" data-end="1580"&gt;Siva&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1581" data-end="1652"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1581" data-end="1626" data-col-size="sm"&gt;&amp;Scaron;irina&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1626" data-end="1652"&gt;355 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1653" data-end="1724"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1653" data-end="1698" data-col-size="sm"&gt;Visina&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1698" data-end="1724"&gt;125 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1725" data-end="1796"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1725" data-end="1770" data-col-size="sm"&gt;Dubina&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1770" data-end="1796"&gt;57 mm&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1797" data-end="1868"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1797" data-end="1842" data-col-size="sm"&gt;Težina&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1842" data-end="1868"&gt;0.05 g&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr data-start="1869" data-end="1940"&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" data-start="1869" data-end="1914" data-col-size="sm"&gt;Sadržaj&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;" data-col-size="sm" data-start="1914" data-end="1940"&gt;1 x Pegla za kosu&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;tr&gt;&#13;&lt;br&gt;&lt;td style="width: 13.5693%;" width="12%"&gt;Prava potro&amp;scaron;ača:&lt;/td&gt;&#13;&lt;br&gt;&lt;td style="width: 86.3324%;"&gt;Zagarantovana sva prava kupaca po osnovu zakona o za&amp;scaron;titi potro&amp;scaron;ača&lt;/td&gt;&#13;&lt;br&gt;&lt;/tr&gt;&#13;&lt;br&gt;&lt;/tbody&gt;&#13;&lt;br&gt;&lt;/table&gt;&lt;/p&gt;</opis>
+
+    <filteri>
+      <filter_grupa ime="Osnovne karakteristike"/>
+    </filteri>
+  </artikal>
+</artikli>

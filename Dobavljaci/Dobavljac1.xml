@@ -1,0 +1,966 @@
+<?xml version="1.0" encoding="utf-8"?>
+<catalog>
+  <product>
+    <_id>425-472</_id>
+    <anProductKey>425</anProductKey>
+    <acProduct>AVU00491</acProduct>
+    <acVideoLink></acVideoLink>
+    <acName>1.4 HDMI spliter 2x out 1x in 1080P </acName>
+    <anAction>0</anAction>
+    <anImportant>1</anImportant>
+    <anDeptKey>104</anDeptKey>
+    <acDept>E-GREEN</acDept>
+    <acInlineSpecification>Karakteristike - Tip: HDMI Spliter Priključci na jednoj strani: HDMI (ženski) Priključci na drugoj strani: 2xHDMI (ženski) Napomena: Spliter podržava 3D  Fizičke karakteristike - Boja: Crna Pakovanje: Strujni adapter (napajanje)  Reklamacioni period - Reklamacioni period: 24 meseca </acInlineSpecification>
+    <anNew>0</anNew>
+    <anAdvice>0</anAdvice>
+    <anBestBuy>0</anBestBuy>
+    <acEan>8606019543648</acEan>
+    <adRelChanged>2024-01-28 17:42:57.313</adRelChanged>
+    <anPrice>1020.9240000000001</anPrice>
+    <anStock>7</anStock>
+    <anOldPrice>0</anOldPrice>
+    <anReserved>0</anReserved>
+    <anRetailPrice>1600</anRetailPrice>
+    <anRecommendedRetailPrice>0</anRecommendedRetailPrice>
+    <anPromoPrice>0</anPromoPrice>
+    <isPromotion>0</isPromotion>
+    <anStockArrival>0</anStockArrival>
+    <anDiscount>0</anDiscount>
+    <acCountry>Kina</acCountry>
+    <acSupplier>GREEN CONNECTION DOO</acSupplier>
+    <anMainCategoryKey>3</anMainCategoryKey>
+    <anCategoryKey>378</anCategoryKey>
+    <anSubCategoryKey>472</anSubCategoryKey>
+    <acMainCategory>IT</acMainCategory>
+    <acCategory>Mrežna oprema</acCategory>
+    <acSubCategory>Spliteri</acSubCategory>
+    <isActive>1</isActive>
+    <anPaymentAdvance>4</anPaymentAdvance>
+    <acProductDescription></acProductDescription>
+    <additionInfo>
+    </additionInfo>
+    <specification>
+      <anGroupId>66</anGroupId>
+      <acGroupName>Karakteristike</acGroupName>
+      <anPriority>1</anPriority>
+      <filterSet>
+        <anFilterId>663</anFilterId>
+        <acFilterSet>Tip</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>HDMI Spliter</filters>
+        <anFilters>9280</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>664</anFilterId>
+        <acFilterSet>Priključci na jednoj strani</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>HDMI (ženski)</filters>
+        <anFilters>14496</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>871</anFilterId>
+        <acFilterSet>Priključci na drugoj strani</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>2xHDMI (ženski)</filters>
+        <anFilters>9281</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>665</anFilterId>
+        <acFilterSet>Napomena</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>Spliter podržava 3D</filters>
+        <anFilters>76105</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>53</anGroupId>
+      <acGroupName>Fizičke karakteristike</acGroupName>
+      <anPriority>2</anPriority>
+      <filterSet>
+        <anFilterId>661</anFilterId>
+        <acFilterSet>Boja</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>Crna</filters>
+        <anFilters>3312</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1809</anFilterId>
+        <acFilterSet>Pakovanje</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>Strujni adapter (napajanje)</filters>
+        <anFilters>16872</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>55</anGroupId>
+      <acGroupName>Reklamacioni period</acGroupName>
+      <anPriority>3</anPriority>
+      <filterSet>
+        <anFilterId>105</anFilterId>
+        <acFilterSet>Reklamacioni period</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>24 meseca</filters>
+        <anFilters>268</anFilters>
+      </filterSet>
+    </specification>
+    <filterIcons>3312</filterIcons>
+    <filterIcons>268</filterIcons>
+    <filterIcons>9280</filterIcons>
+    <filterIcons>16872</filterIcons>
+    <filterIcons>14496</filterIcons>
+    <filterIcons>9281</filterIcons>
+    <filterIcons>76105</filterIcons>
+    <acSeoTitle>E-GREEN 1.4 HDMI spliter 2x out 1x in 1080P </acSeoTitle>
+    <acSeoDescription>E-GREEN 1.4 HDMI spliter 2x out 1x in 1080P </acSeoDescription>
+    <acSeoKeywords>E-GREEN 1.4 HDMI spliter 2x out 1x in 1080P </acSeoKeywords>
+    <acSeoUrl></acSeoUrl>
+    <acSeoHeader>E-GREEN 1.4 HDMI spliter 2x out 1x in 1080P </acSeoHeader>
+    <acSeoShortPageDescription></acSeoShortPageDescription>
+    <anDimDepth>305</anDimDepth>
+    <anDimWidth>55</anDimWidth>
+    <anDimHeight>220</anDimHeight>
+    <anDimWeightBrutto>0.3</anDimWeightBrutto>
+    <anTransportPack>1</anTransportPack>
+  </product>
+  <product>
+    <_id>8572-479</_id>
+    <anProductKey>8572</anProductKey>
+    <acProduct>HDD04121</acProduct>
+    <acVideoLink></acVideoLink>
+    <acName>1.92TB SSD SATA RI 6Gbps 512e  2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit </acName>
+    <anAction>0</anAction>
+    <anImportant>1</anImportant>
+    <anDeptKey>41</anDeptKey>
+    <acDept>DELL</acDept>
+    <acInlineSpecification>Osnovne karakteristike - Tip: SSD Format: 2.5 inča (3.5 inča Carrier) Kapacitet diska: 1.92TB Interfejs: SATA III Protok: 6 Gbps  Ostale karakteristike - Dodatne funkcije: Hot Plug Podržane tehnologije: NAND Flash Napomena: Read Intensive  Fizičke karakteristike - Pakovanje: Assembled Kit 3.5&#34; 14G  Reklamacioni period - Reklamacioni period: 24 meseca </acInlineSpecification>
+    <anNew>0</anNew>
+    <anAdvice>0</anAdvice>
+    <anBestBuy>0</anBestBuy>
+    <acEan>5397184922965</acEan>
+    <adRelChanged>2025-10-14 11:01:58.14</adRelChanged>
+    <anPrice>81022.683924</anPrice>
+    <anStock>9</anStock>
+    <anOldPrice>0</anOldPrice>
+    <anReserved>0</anReserved>
+    <anRetailPrice>117310</anRetailPrice>
+    <anRecommendedRetailPrice>0</anRecommendedRetailPrice>
+    <anPromoPrice>0</anPromoPrice>
+    <isPromotion>0</isPromotion>
+    <anStockArrival>0</anStockArrival>
+    <anDiscount>0</anDiscount>
+    <acCountry>Kina</acCountry>
+    <acSupplier>EWE COMP DOO</acSupplier>
+    <anMainCategoryKey>3</anMainCategoryKey>
+    <anCategoryKey>377</anCategoryKey>
+    <anSubCategoryKey>479</anSubCategoryKey>
+    <acMainCategory>IT</acMainCategory>
+    <acCategory>Serveri i oprema</acCategory>
+    <acSubCategory>Serverski HDD</acSubCategory>
+    <isActive>1</isActive>
+    <anPaymentAdvance>4</anPaymentAdvance>
+    <acProductDescription></acProductDescription>
+    <additionInfo>
+    </additionInfo>
+    <specification>
+      <anGroupId>85</anGroupId>
+      <acGroupName>Osnovne karakteristike</acGroupName>
+      <anPriority>1</anPriority>
+      <filterSet>
+        <anFilterId>616</anFilterId>
+        <acFilterSet>Tip</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>SSD</filters>
+        <anFilters>3093</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>182</anFilterId>
+        <acFilterSet>Format</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>2.5 inča (3.5 inča Carrier)</filters>
+        <anFilters>48781</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>183</anFilterId>
+        <acFilterSet>Kapacitet diska</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>1.92TB</filters>
+        <anFilters>70459</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>184</anFilterId>
+        <acFilterSet>Interfejs</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>SATA III</filters>
+        <anFilters>1107</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1518</anFilterId>
+        <acFilterSet>Protok</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>6 Gbps</filters>
+        <anFilters>83806</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>87</anGroupId>
+      <acGroupName>Ostale karakteristike</acGroupName>
+      <anPriority>2</anPriority>
+      <filterSet>
+        <anFilterId>952</anFilterId>
+        <acFilterSet>Dodatne funkcije</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>Hot Plug</filters>
+        <anFilters>48783</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>623</anFilterId>
+        <acFilterSet>Podržane tehnologije</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>NAND Flash</filters>
+        <anFilters>64410</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>625</anFilterId>
+        <acFilterSet>Napomena</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>Read Intensive</filters>
+        <anFilters>79276</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>55</anGroupId>
+      <acGroupName>Reklamacioni period</acGroupName>
+      <anPriority>3</anPriority>
+      <filterSet>
+        <anFilterId>105</anFilterId>
+        <acFilterSet>Reklamacioni period</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>24 meseca</filters>
+        <anFilters>268</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>53</anGroupId>
+      <acGroupName>Fizičke karakteristike</acGroupName>
+      <anPriority>3</anPriority>
+      <filterSet>
+        <anFilterId>2100</anFilterId>
+        <acFilterSet>Pakovanje</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>Assembled Kit 3.5&#34; 14G</filters>
+        <anFilters>74780</anFilters>
+      </filterSet>
+    </specification>
+    <filterIcons>268</filterIcons>
+    <filterIcons>48783</filterIcons>
+    <filterIcons>48781</filterIcons>
+    <filterIcons>1107</filterIcons>
+    <filterIcons>83806</filterIcons>
+    <filterIcons>3093</filterIcons>
+    <filterIcons>79276</filterIcons>
+    <filterIcons>64410</filterIcons>
+    <filterIcons>74780</filterIcons>
+    <filterIcons>70459</filterIcons>
+    <acSeoTitle>DELL 1.92TB SSD SATA RI 6Gbps 512e  2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit </acSeoTitle>
+    <acSeoDescription>DELL 1.92TB SSD SATA RI 6Gbps 512e  2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit </acSeoDescription>
+    <acSeoKeywords>DELL 1.92TB SSD SATA RI 6Gbps 512e  2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit </acSeoKeywords>
+    <acSeoUrl></acSeoUrl>
+    <acSeoHeader>DELL 1.92TB SSD SATA RI 6Gbps 512e  2.5in with 3.5in HYB CARR, Hot-Plug, CUS Kit </acSeoHeader>
+    <acSeoShortPageDescription></acSeoShortPageDescription>
+    <anDimDepth>305</anDimDepth>
+    <anDimWidth>220</anDimWidth>
+    <anDimHeight>55</anDimHeight>
+    <anDimWeightBrutto>0.65</anDimWeightBrutto>
+  </product>
+  <product>
+    <_id>17715-500</_id>
+    <anProductKey>17715</anProductKey>
+    <acProduct>DSS00267</acProduct>
+    <acVideoLink></acVideoLink>
+    <acName>100 inča 100DM66E 4K UHD 500 nita Digital Signage Display - 24/7 Operation </acName>
+    <anAction>0</anAction>
+    <anImportant>1</anImportant>
+    <anDeptKey>66</anDeptKey>
+    <acDept>HISENSE</acDept>
+    <acInlineSpecification>Tip - Tip: Digital Signage Display  Ekran - Režim rada: 24/7 Veličina ekrana: 100 inča Rezolucija: 3.840 x 2.160 Tip ekrana: VA LED Tip panela: VA Pozadinsko osvetljenje: Direct LED Nativni kontrast: 5.000:1 Osvetljenje: 500 nita Odziv: 8ms Uglovi gledanja: 178 stepeni horizontalni,178 stepeni vertikalni Vertikalno osvežavanje: 60Hz Paleta boja: 1.07 milijardi boja Ostalo: 90% of DCI-P3,Haze 25%  Softver - Operativni sistem: Android 11 Programi / Ekskluzivne aplikacije / Servisi: Google Play Store  Procesor / Čipset - Procesor: ARM Cortex A55 Grafički procesor: ARM Mali G52  Memorija - RAM memorija: 3GB Unutrašnja memorija: 32GB eMMC  Mreža - Wi-Fi: Da Bluetooth: 5.1 Žična mreža (LAN): Da  Priključci / Slotovi - DisplayPort priključci: 1x DisplayPort 1.2 HDMI priključci: 1x HDMI 2.0 Out,2x HDMI 2.0 USB priključci: 1x USB 2.0 (Tip A),1x USB 3.0 (Tip A) Audio izlaz: 3.5mm Ostali priključci / Slotovi: 1x RS-232,RJ-45  Audio - Zvučnici: Ugrađeni Snaga zvučnika: 2x 15W  Fizičke karakteristike - Dodatne mogućnosti: Mogućnost montiranja i vertikalno i horizontalno Montiranje na zid: VESA 600mm x 600mm Masa: 58.7kg Boja: Crna Pakovanje: 2x AAA baterije,Daljinski upravljač,Naponski kabl,RS232 kabl  Reklamacioni period - Reklamacioni period: 36 meseci </acInlineSpecification>
+    <anNew>0</anNew>
+    <anAdvice>0</anAdvice>
+    <anBestBuy>0</anBestBuy>
+    <acEan>6973172947081</acEan>
+    <adRelChanged>2025-11-26 13:20:32.76</adRelChanged>
+    <anPrice>583325.0849772</anPrice>
+    <anStock>1</anStock>
+    <anOldPrice>0</anOldPrice>
+    <anReserved>0</anReserved>
+    <anRetailPrice>836940</anRetailPrice>
+    <anRecommendedRetailPrice>0</anRecommendedRetailPrice>
+    <anPromoPrice>0</anPromoPrice>
+    <isPromotion>0</isPromotion>
+    <anStockArrival>0</anStockArrival>
+    <anDiscount>0</anDiscount>
+    <acCountry>Kina</acCountry>
+    <acSupplier>EWE COMP DOO</acSupplier>
+    <anMainCategoryKey>2</anMainCategoryKey>
+    <anCategoryKey>499</anCategoryKey>
+    <anSubCategoryKey>500</anSubCategoryKey>
+    <acMainCategory>Display, Televizori, Projektori, Audio</acMainCategory>
+    <acCategory>Display, Signage i oprema</acCategory>
+    <acSubCategory>Digital signage systems</acSubCategory>
+    <isActive>1</isActive>
+    <anPaymentAdvance>4</anPaymentAdvance>
+    <acProductDescription></acProductDescription>
+    <additionInfo>
+      <acAction>
+        <_id>50914</_id>
+        <acProduct>DSS00267</acProduct>
+        <anProductKey>17715</anProductKey>
+        <anProductAdditionalInfoId>3703</anProductAdditionalInfoId>
+        <acAdditionalInfoType>acAction</acAdditionalInfoType>
+        <acAdditionalInfoName>HISENSE 3 godine garancije - Digital Signage Display</acAdditionalInfoName>
+        <acLink></acLink>
+        <acTitle></acTitle>
+        <acColor></acColor>
+        <isInverse>0</isInverse>
+        <acIcon></acIcon>
+        <acIconImage>badges/2023/06/2023-06-30356741.png</acIconImage>
+        <acIconType>1</acIconType>
+        <anForLoggedUser>2</anForLoggedUser>
+        <anSpecialKey>0</anSpecialKey>
+        <acSeoTitle>HISENSE 3 godine garancije - Digital Signage Display</acSeoTitle>
+        <acSeoDescription>HISENSE 3 godine garancije - Digital Signage Display</acSeoDescription>
+        <acSeoKeywords>HISENSE 3 godine garancije - Digital Signage Display</acSeoKeywords>
+        <acSeoUrl></acSeoUrl>
+        <acSeoHeader>HISENSE 3 godine garancije - Digital Signage Display</acSeoHeader>
+        <acSeoShortPageDescription>HISENSE 3 godine garancije - Digital Signage Display</acSeoShortPageDescription>
+      </acAction>
+    </additionInfo>
+    <specification>
+      <anGroupId>226</anGroupId>
+      <acGroupName>Tip</acGroupName>
+      <anPriority>1</anPriority>
+      <filterSet>
+        <anFilterId>2695</anFilterId>
+        <acFilterSet>Tip</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Digital Signage Display</filters>
+        <anFilters>95776</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>49</anGroupId>
+      <acGroupName>Ekran</acGroupName>
+      <anPriority>2</anPriority>
+      <filterSet>
+        <anFilterId>3126</anFilterId>
+        <acFilterSet>Režim rada</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>24/7</filters>
+        <anFilters>96724</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>129</anFilterId>
+        <acFilterSet>Veličina ekrana</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>100 inča</filters>
+        <anFilters>99880</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>128</anFilterId>
+        <acFilterSet>Rezolucija</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>3.840 x 2.160</filters>
+        <anFilters>34137</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1881</anFilterId>
+        <acFilterSet>Tip ekrana</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>VA LED</filters>
+        <anFilters>98164</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1882</anFilterId>
+        <acFilterSet>Tip panela</acFilterSet>
+        <anPriority>6</anPriority>
+        <filters>VA</filters>
+        <anFilters>35707</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1880</anFilterId>
+        <acFilterSet>Pozadinsko osvetljenje</acFilterSet>
+        <anPriority>7</anPriority>
+        <filters>Direct LED</filters>
+        <anFilters>58104</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>131</anFilterId>
+        <acFilterSet>Nativni kontrast</acFilterSet>
+        <anPriority>11</anPriority>
+        <filters>5.000:1</filters>
+        <anFilters>8317</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>132</anFilterId>
+        <acFilterSet>Osvetljenje</acFilterSet>
+        <anPriority>13</anPriority>
+        <filters>500 nita</filters>
+        <anFilters>43466</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>135</anFilterId>
+        <acFilterSet>Odziv</acFilterSet>
+        <anPriority>14</anPriority>
+        <filters>8ms</filters>
+        <anFilters>873</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>130</anFilterId>
+        <acFilterSet>Uglovi gledanja</acFilterSet>
+        <anPriority>15</anPriority>
+        <filters>178 stepeni horizontalni, 178 stepeni vertikalni</filters>
+        <anFilters>874,877</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>137</anFilterId>
+        <acFilterSet>Vertikalno osvežavanje</acFilterSet>
+        <anPriority>16</anPriority>
+        <filters>60Hz</filters>
+        <anFilters>780</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>719</anFilterId>
+        <acFilterSet>Paleta boja</acFilterSet>
+        <anPriority>19</anPriority>
+        <filters>1.07 milijardi boja</filters>
+        <anFilters>14363</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1631</anFilterId>
+        <acFilterSet>Ostalo</acFilterSet>
+        <anPriority>21</anPriority>
+        <filters>Haze 25%, 90% of DCI-P3</filters>
+        <anFilters>70252,68131</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>118</anGroupId>
+      <acGroupName>Softver</acGroupName>
+      <anPriority>3</anPriority>
+      <filterSet>
+        <anFilterId>330</anFilterId>
+        <acFilterSet>Operativni sistem</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Android 11</filters>
+        <anFilters>77845</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1421</anFilterId>
+        <acFilterSet>Programi / Ekskluzivne aplikacije / Servisi</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>Google Play Store</filters>
+        <anFilters>97706</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>146</anGroupId>
+      <acGroupName>Procesor / Čipset</acGroupName>
+      <anPriority>4</anPriority>
+      <filterSet>
+        <anFilterId>321</anFilterId>
+        <acFilterSet>Procesor</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>ARM Cortex A55</filters>
+        <anFilters>73006</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>323</anFilterId>
+        <acFilterSet>Grafički procesor</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>ARM Mali G52</filters>
+        <anFilters>97936</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>76</anGroupId>
+      <acGroupName>Memorija</acGroupName>
+      <anPriority>5</anPriority>
+      <filterSet>
+        <anFilterId>322</anFilterId>
+        <acFilterSet>RAM memorija</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>3GB</filters>
+        <anFilters>35009</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>324</anFilterId>
+        <acFilterSet>Unutrašnja memorija</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>32GB eMMC</filters>
+        <anFilters>44832</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>80</anGroupId>
+      <acGroupName>Mreža</acGroupName>
+      <anPriority>6</anPriority>
+      <filterSet>
+        <anFilterId>1891</anFilterId>
+        <acFilterSet>Wi-Fi</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Da</filters>
+        <anFilters>36131</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>336</anFilterId>
+        <acFilterSet>Bluetooth</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>5.1</filters>
+        <anFilters>82682</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>59</anFilterId>
+        <acFilterSet>Žična mreža (LAN)</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>Da</filters>
+        <anFilters>49028</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>142</anGroupId>
+      <acGroupName>Priključci / Slotovi</acGroupName>
+      <anPriority>7</anPriority>
+      <filterSet>
+        <anFilterId>383</anFilterId>
+        <acFilterSet>DisplayPort priključci</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>1x DisplayPort 1.2</filters>
+        <anFilters>61480</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1849</anFilterId>
+        <acFilterSet>HDMI priključci</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>1x HDMI 2.0 Out, 2x HDMI 2.0</filters>
+        <anFilters>96553,52514</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1883</anFilterId>
+        <acFilterSet>USB priključci</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>1x USB 2.0 (Tip A), 1x USB 3.0 (Tip A)</filters>
+        <anFilters>113422,132049</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>166</anFilterId>
+        <acFilterSet>Audio izlaz</acFilterSet>
+        <anPriority>6</anPriority>
+        <filters>3.5mm</filters>
+        <anFilters>923</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1879</anFilterId>
+        <acFilterSet>Ostali priključci / Slotovi</acFilterSet>
+        <anPriority>10</anPriority>
+        <filters>RJ-45, 1x RS-232</filters>
+        <anFilters>35567,63414</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>37</anGroupId>
+      <acGroupName>Audio</acGroupName>
+      <anPriority>8</anPriority>
+      <filterSet>
+        <anFilterId>2613</anFilterId>
+        <acFilterSet>Zvučnici</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Ugrađeni</filters>
+        <anFilters>62536</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>152</anFilterId>
+        <acFilterSet>Snaga zvučnika</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>2x 15W</filters>
+        <anFilters>61784</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>53</anGroupId>
+      <acGroupName>Fizičke karakteristike</acGroupName>
+      <anPriority>9</anPriority>
+      <filterSet>
+        <anFilterId>144</anFilterId>
+        <acFilterSet>Dodatne mogućnosti</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Mogućnost montiranja i vertikalno i horizontalno</filters>
+        <anFilters>96729</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>146</anFilterId>
+        <acFilterSet>Montiranje na zid</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>VESA 600mm x 600mm</filters>
+        <anFilters>43511</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>147</anFilterId>
+        <acFilterSet>Masa</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>58.7kg</filters>
+        <anFilters>134993</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>145</anFilterId>
+        <acFilterSet>Boja</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>Crna</filters>
+        <anFilters>773</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>148</anFilterId>
+        <acFilterSet>Pakovanje</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>Naponski kabl, Daljinski upravljač, RS232 kabl, 2x AAA baterije</filters>
+        <anFilters>778,2092,72344,9449</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>55</anGroupId>
+      <acGroupName>Reklamacioni period</acGroupName>
+      <anPriority>11</anPriority>
+      <filterSet>
+        <anFilterId>105</anFilterId>
+        <acFilterSet>Reklamacioni period</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>36 meseci</filters>
+        <anFilters>188</anFilters>
+      </filterSet>
+    </specification>
+    <filterIcons>62536</filterIcons>
+    <filterIcons>873</filterIcons>
+    <filterIcons>70252</filterIcons>
+    <filterIcons>43466</filterIcons>
+    <filterIcons>14363</filterIcons>
+    <filterIcons>58104</filterIcons>
+    <filterIcons>34137</filterIcons>
+    <filterIcons>96724</filterIcons>
+    <filterIcons>874</filterIcons>
+    <filterIcons>780</filterIcons>
+    <filterIcons>773</filterIcons>
+    <filterIcons>96729</filterIcons>
+    <filterIcons>778</filterIcons>
+    <filterIcons>36131</filterIcons>
+    <filterIcons>49028</filterIcons>
+    <filterIcons>923</filterIcons>
+    <filterIcons>61480</filterIcons>
+    <filterIcons>96553</filterIcons>
+    <filterIcons>35567</filterIcons>
+    <filterIcons>97936</filterIcons>
+    <filterIcons>95776</filterIcons>
+    <filterIcons>35009</filterIcons>
+    <filterIcons>82682</filterIcons>
+    <filterIcons>77845</filterIcons>
+    <filterIcons>73006</filterIcons>
+    <filterIcons>44832</filterIcons>
+    <filterIcons>97706</filterIcons>
+    <filterIcons>113422</filterIcons>
+    <filterIcons>188</filterIcons>
+    <filterIcons>61784</filterIcons>
+    <filterIcons>99880</filterIcons>
+    <filterIcons>8317</filterIcons>
+    <filterIcons>98164</filterIcons>
+    <filterIcons>35707</filterIcons>
+    <filterIcons>43511</filterIcons>
+    <filterIcons>134993</filterIcons>
+    <acSeoTitle>HISENSE 100 inča 100DM66E 4K UHD 500 nita Digital Signage Display - 24/7 Operation </acSeoTitle>
+    <acSeoDescription>HISENSE 100 inča 100DM66E 4K UHD 500 nita Digital Signage Display - 24/7 Operation </acSeoDescription>
+    <acSeoKeywords>HISENSE 100 inča 100DM66E 4K UHD 500 nita Digital Signage Display - 24/7 Operation </acSeoKeywords>
+    <acSeoUrl></acSeoUrl>
+    <acSeoHeader>HISENSE 100 inča 100DM66E 4K UHD 500 nita Digital Signage Display - 24/7 Operation </acSeoHeader>
+    <acSeoShortPageDescription></acSeoShortPageDescription>
+    <anDimDepth>330</anDimDepth>
+    <anDimWidth>2500</anDimWidth>
+    <anDimHeight>1500</anDimHeight>
+    <anDimWeightBrutto>73.5</anDimWeightBrutto>
+    <anTransportPack>1</anTransportPack>
+  </product>
+  <product>
+    <_id>13648-306</_id>
+    <anProductKey>13648</anProductKey>
+    <acProduct>APA02265</acProduct>
+    <acVideoLink></acVideoLink>
+    <acName>SVCX 0350 Kese za usisivač SVC 3001 (5 kom) </acName>
+    <anAction>0</anAction>
+    <anImportant>1</anImportant>
+    <anDeptKey>64</anDeptKey>
+    <acDept>SENCOR</acDept>
+    <acInlineSpecification>Osnovne karakteristike - Tip: Kese za usisivač Vrsta kese: Mikrofiber Podržani modeli usisivača: SVC 3001 Pakovanje: 5 kesa u pakovanju Napomena: Otpornost na habanje,Otpornost na vlagu,Visoka čvrstoća </acInlineSpecification>
+    <anNew>0</anNew>
+    <anAdvice>0</anAdvice>
+    <anBestBuy>0</anBestBuy>
+    <acEan>8590669090778</acEan>
+    <adRelChanged>2025-11-26 11:20:33.837</adRelChanged>
+    <anPrice>633.99627</anPrice>
+    <anStock>2</anStock>
+    <anOldPrice>0</anOldPrice>
+    <anReserved>0</anReserved>
+    <anRetailPrice>950</anRetailPrice>
+    <anRecommendedRetailPrice>0</anRecommendedRetailPrice>
+    <anPromoPrice>0</anPromoPrice>
+    <isPromotion>0</isPromotion>
+    <anStockArrival>0</anStockArrival>
+    <anDiscount>0</anDiscount>
+    <acCountry>Kina</acCountry>
+    <acSupplier>EWE COMP DOO</acSupplier>
+    <anMainCategoryKey>6</anMainCategoryKey>
+    <anCategoryKey>275</anCategoryKey>
+    <anSubCategoryKey>306</anSubCategoryKey>
+    <acMainCategory>Kućni aparati i posuđe</acMainCategory>
+    <acCategory>Usisivači</acCategory>
+    <acSubCategory>Usisivači</acSubCategory>
+    <isActive>1</isActive>
+    <anPaymentAdvance>4</anPaymentAdvance>
+    <acProductDescription></acProductDescription>
+   
+    <additionInfo>
+    </additionInfo>
+    <specification>
+      <anGroupId>85</anGroupId>
+      <acGroupName>Osnovne karakteristike</acGroupName>
+      <anPriority>1</anPriority>
+      <filterSet>
+        <anFilterId>2048</anFilterId>
+        <acFilterSet>Tip</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Kese za usisivač</filters>
+        <anFilters>40882</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1866</anFilterId>
+        <acFilterSet>Vrsta kese</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>Mikrofiber</filters>
+        <anFilters>94151</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1867</anFilterId>
+        <acFilterSet>Podržani modeli usisivača</acFilterSet>
+        <anPriority>3</anPriority>
+        <filters>SVC 3001</filters>
+        <anFilters>101928</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1865</anFilterId>
+        <acFilterSet>Pakovanje</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>5 kesa u pakovanju</filters>
+        <anFilters>36401</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>1868</anFilterId>
+        <acFilterSet>Napomena</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>Otpornost na habanje, Otpornost na vlagu, Visoka čvrstoća</filters>
+        <anFilters>118686,99251,118687</anFilters>
+      </filterSet>
+    </specification>
+    <filterIcons>36401</filterIcons>
+    <filterIcons>40882</filterIcons>
+    <filterIcons>118686</filterIcons>
+    <filterIcons>94151</filterIcons>
+    <filterIcons>101928</filterIcons>
+    <acSeoTitle>SENCOR SVCX 0350 Kese za usisivač SVC 3001 (5 kom) </acSeoTitle>
+    <acSeoDescription>SENCOR SVCX 0350 Kese za usisivač SVC 3001 (5 kom) </acSeoDescription>
+    <acSeoKeywords>SENCOR SVCX 0350 Kese za usisivač SVC 3001 (5 kom) </acSeoKeywords>
+    <acSeoUrl></acSeoUrl>
+    <acSeoHeader>SENCOR SVCX 0350 Kese za usisivač SVC 3001 (5 kom) </acSeoHeader>
+    <acSeoShortPageDescription></acSeoShortPageDescription>
+    <anDimDepth>205</anDimDepth>
+    <anDimWidth>85</anDimWidth>
+    <anDimHeight>280</anDimHeight>
+    <anDimWeightBrutto>0.0039</anDimWeightBrutto>
+    <anTransportPack>9</anTransportPack>
+  </product>
+
+
+  <product>
+    <_id>14862-505</_id>
+    <anProductKey>14862</anProductKey>
+    <acProduct>ZVU03438</acProduct>
+    <acVideoLink>Memg3yxEQj0</acVideoLink>
+    <acName>Žični USB Capsule Elite Gaming mikrofon beli (AP-PUMIC-W1) </acName>
+    <anAction>1</anAction>
+    <anImportant>1</anImportant>
+    <anDeptKey>54</anDeptKey>
+    <acDept>NZXT</acDept>
+    <acInlineSpecification>Karakteristike - Frekventni opseg: 20Hz - 20kHz Osetljivost: 120dB Povezivost: Žični Priključci: USB tip A Ostalo: Cardioid,Kontrola jačine zvuka,NZXT cam softver,RGB Lighting,Taster za isključivanje (mute) mikrofona  Fizičke karakteristike - Boja: Bela Dužina kabla: 2m  Reklamacioni period - Reklamacioni period: 24 meseca </acInlineSpecification>
+    <anNew>0</anNew>
+    <anAdvice>0</anAdvice>
+    <anBestBuy>0</anBestBuy>
+    <acEan>5056547205557</acEan>
+    <adRelChanged>2025-07-08 13:33:00.59</adRelChanged>
+    <anPrice>6158.835</anPrice>
+    <anStock>4</anStock>
+    <anOldPrice>11084.67</anOldPrice>
+    <anReserved>0</anReserved>
+    <anRetailPrice>14630</anRetailPrice>
+    <anRecommendedRetailPrice>0</anRecommendedRetailPrice>
+    <anPromoPrice>49.95</anPromoPrice>
+    <isPromotion>1</isPromotion>
+    <anStockArrival>0</anStockArrival>
+    <anDiscount>0</anDiscount>
+    <acCountry>Kina</acCountry>
+    <acSupplier>EWE COMP DOO</acSupplier>
+    <anMainCategoryKey>2</anMainCategoryKey>
+    <anCategoryKey>498</anCategoryKey>
+    <anSubCategoryKey>505</anSubCategoryKey>
+    <acMainCategory>Display, Televizori, Projektori, Audio</acMainCategory>
+    <acCategory>Audio oprema</acCategory>
+    <acSubCategory>Slušalice i mikrofoni</acSubCategory>
+    <isActive>1</isActive>
+    <anPaymentAdvance>4</anPaymentAdvance>
+    <acProductDescription></acProductDescription>
+      <acThumbnail>Memg3yxEQj0</acThumbnail>
+      <acType>video</acType>
+      <acSeoTitle />
+      <acSeoDescription />
+    <urlImages />
+    <additionInfo>
+      <acAction>
+        <_id>50799</_id>
+        <acProduct>ZVU03438</acProduct>
+        <anProductKey>14862</anProductKey>
+        <anProductAdditionalInfoId>7200</anProductAdditionalInfoId>
+        <acAdditionalInfoType>acAction</acAdditionalInfoType>
+        <acAdditionalInfoName>TRENUTNO NA AKCIJI</acAdditionalInfoName>
+        <acLink></acLink>
+        <acTitle>Trenutno na akciji</acTitle>
+        <acColor>#03BEFC</acColor>
+        <isInverse>0</isInverse>
+        <acIcon>fas fa-percent</acIcon>
+        <acIconImage></acIconImage>
+        <acIconType>0</acIconType>
+        <anForLoggedUser>1</anForLoggedUser>
+        <anSpecialKey>14</anSpecialKey>
+        <acSeoTitle>TRENUTNO NA AKCIJI</acSeoTitle>
+        <acSeoDescription>TRENUTNO NA AKCIJI</acSeoDescription>
+        <acSeoKeywords>TRENUTNO NA AKCIJI</acSeoKeywords>
+        <acSeoUrl></acSeoUrl>
+        <acSeoHeader>TRENUTNO NA AKCIJI</acSeoHeader>
+        <acSeoShortPageDescription>TRENUTNO NA AKCIJI</acSeoShortPageDescription>
+      </acAction>
+      <acDocument>
+        <_id>38732</_id>
+        <acProduct>ZVU03438</acProduct>
+        <anProductKey>14862</anProductKey>
+        <anProductAdditionalInfoId>194</anProductAdditionalInfoId>
+        <acAdditionalInfoType>acDocument</acAdditionalInfoType>
+        <acAdditionalInfoName>Uputstvo za slušalice</acAdditionalInfoName>
+        <acLink></acLink>
+        <acTitle>slusalice.pdf</acTitle>
+        <acColor></acColor>
+        <isInverse>0</isInverse>
+        <acIcon></acIcon>
+        <acIconImage />
+        <acIconType>0</acIconType>
+        <anForLoggedUser>2</anForLoggedUser>
+        <anSpecialKey>0</anSpecialKey>
+        <acSeoTitle>Uputstvo za slušalice</acSeoTitle>
+        <acSeoDescription>Uputstvo za slušalice</acSeoDescription>
+        <acSeoKeywords>Uputstvo za slušalice</acSeoKeywords>
+        <acSeoUrl></acSeoUrl>
+        <acSeoHeader>Uputstvo za slušalice</acSeoHeader>
+        <acSeoShortPageDescription>Uputstvo za slušalice</acSeoShortPageDescription>
+      </acDocument>
+    </additionInfo>
+    <specification>
+      <anGroupId>66</anGroupId>
+      <acGroupName>Karakteristike</acGroupName>
+      <anPriority>1</anPriority>
+      <filterSet>
+        <anFilterId>930</anFilterId>
+        <acFilterSet>Frekventni opseg</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>20Hz - 20kHz</filters>
+        <anFilters>68987</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>931</anFilterId>
+        <acFilterSet>Osetljivost</acFilterSet>
+        <anPriority>4</anPriority>
+        <filters>120dB</filters>
+        <anFilters>113608</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>933</anFilterId>
+        <acFilterSet>Povezivost</acFilterSet>
+        <anPriority>5</anPriority>
+        <filters>Žični</filters>
+        <anFilters>5331</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>2172</anFilterId>
+        <acFilterSet>Priključci</acFilterSet>
+        <anPriority>6</anPriority>
+        <filters>USB tip A</filters>
+        <anFilters>74910</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>938</anFilterId>
+        <acFilterSet>Ostalo</acFilterSet>
+        <anPriority>7</anPriority>
+        <filters>Taster za isključivanje (mute) mikrofona, Kontrola jačine zvuka, RGB Lighting, Cardioid, NZXT cam softver</filters>
+        <anFilters>87936,72719,79176,117868,133537</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>53</anGroupId>
+      <acGroupName>Fizičke karakteristike</acGroupName>
+      <anPriority>2</anPriority>
+      <filterSet>
+        <anFilterId>935</anFilterId>
+        <acFilterSet>Boja</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>Bela</filters>
+        <anFilters>15936</anFilters>
+      </filterSet>
+      <filterSet>
+        <anFilterId>936</anFilterId>
+        <acFilterSet>Dužina kabla</acFilterSet>
+        <anPriority>2</anPriority>
+        <filters>2m</filters>
+        <anFilters>75939</anFilters>
+      </filterSet>
+    </specification>
+    <specification>
+      <anGroupId>55</anGroupId>
+      <acGroupName>Reklamacioni period</acGroupName>
+      <anPriority>7</anPriority>
+      <filterSet>
+        <anFilterId>105</anFilterId>
+        <acFilterSet>Reklamacioni period</acFilterSet>
+        <anPriority>1</anPriority>
+        <filters>24 meseca</filters>
+        <anFilters>268</anFilters>
+      </filterSet>
+    </specification>
+    <filterIcons>268</filterIcons>
+    <filterIcons>68987</filterIcons>
+    <filterIcons>5331</filterIcons>
+    <filterIcons>87936</filterIcons>
+    <filterIcons>15936</filterIcons>
+    <filterIcons>75939</filterIcons>
+    <filterIcons>113608</filterIcons>
+    <filterIcons>74910</filterIcons>
+    <acSeoTitle>NZXT Žični USB Capsule Elite Gaming mikrofon beli (AP-PUMIC-W1) </acSeoTitle>
+    <acSeoDescription>NZXT Žični USB Capsule Elite Gaming mikrofon beli (AP-PUMIC-W1) </acSeoDescription>
+    <acSeoKeywords>NZXT Žični USB Capsule Elite Gaming mikrofon beli (AP-PUMIC-W1) </acSeoKeywords>
+    <acSeoUrl></acSeoUrl>
+    <acSeoHeader>NZXT Žični USB Capsule Elite Gaming mikrofon beli (AP-PUMIC-W1) </acSeoHeader>
+    <acSeoShortPageDescription></acSeoShortPageDescription>
+    <anDimDepth>172</anDimDepth>
+    <anDimWidth>170</anDimWidth>
+    <anDimHeight>300</anDimHeight>
+    <anDimWeightBrutto>1.57</anDimWeightBrutto>
+  </product>
+</catalog>
